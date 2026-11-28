@@ -28,6 +28,6 @@
 ### 🌷 Let's Connect!
 - 🌐 Website: esthyj.github.io
 - 📧 Email: esthyj@naver.com
-- 🔗 LinkedIn: [yeeun-jeon-belu](https://linkedin.com/in/yeeun-jeon-belu)
+- 🔗 LinkedIn: [yeeun-jeon-belu](https://linkedin.com/in/yeeun-jeon-engineer)
 
 <h3 align="center">Developing human-centered LLM and AI technologies!💕</h3>
