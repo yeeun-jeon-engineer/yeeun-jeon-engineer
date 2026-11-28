@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=100&section=header&text=Hello World!&fontSize=70&fontColor=000000&animation=twinkling&customColorList=ADD8E6,87CEEB,00BFFF,1E90FF,0000FF" />
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=100&section=header&text=Hello%20World!&fontSize=70&fontColor=000000&animation=twinkling&color=0:ADD8E6,25:87CEEB,50:00BFFF,75:1E90FF,100:0000FF" />
 </p>
 <h1 align="center">✨ I'm Yeeun Jeon! ✨</h1>
 <h3 align="center">🧑‍💻 AI Engineer </h3>
