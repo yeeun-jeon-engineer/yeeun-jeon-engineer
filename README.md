@@ -26,8 +26,8 @@
 - 🏫 Hanyang University, B.S. in **Data Science** (2021.03~2025.08)
 
 ### 🌷 Let's Connect!
-- 🌐 Website: esthyj.github.io
-- 📧 Email: esthyj@naver.com
-- 🔗 LinkedIn: [yeeun-jeon-belu](https://linkedin.com/in/yeeun-jeon-engineer)
+- 🌐 Website: yeeun-jeon-engineer.github.io
+- 📧 Email: yeeun.jeon.engineer@gmail.com
+- 🔗 LinkedIn: [yeeun-jeon-engineer](https://linkedin.com/in/yeeun-jeon-engineer)
 
 <h3 align="center">Developing human-centered LLM and AI technologies!💕</h3>
